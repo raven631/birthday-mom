@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday kay mother</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at top, #6b2d8c 0%, #3e1660 45%, #1f0a33 100%);
+    font-family: 'Georgia', 'Segoe UI', serif;
+    position: relative;
+  }
+
+  /* Soft glowing background circles */
+  .glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.4;
+  }
+  .glow1 { width: 300px; height: 300px; background: #d291f7; top: 10%; left: 10%; animation: pulse 6s ease-in-out infinite; }
+  .glow2 { width: 220px; height: 220px; background: #ff8fd1; bottom: 8%; right: 12%; animation: pulse 7s ease-in-out infinite 1s; }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.35; }
+    50% { transform: scale(1.3); opacity: 0.6; }
+  }
+
+  .card {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 50px 40px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 24px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+    max-width: 90%;
+  }
+
+  .card h1 {
+    margin: 0;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    color: #fbe8ff;
+    text-shadow: 0 0 20px #d291f7, 0 0 40px #b46be0;
+    letter-spacing: 1px;
+    animation: glow 3s ease-in-out infinite;
+  }
+
+  @keyframes glow {
+    0%, 100% { text-shadow: 0 0 15px #d291f7, 0 0 30px #b46be0; }
+    50% { text-shadow: 0 0 30px #ffb3f0, 0 0 55px #d291f7; }
+  }
+
+  .card p {
+    margin-top: 18px;
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    color: #eddcfa;
+    line-height: 1.6;
+  }
+
+  .heart {
+    color: #ff8fd1;
+  }
+
+  /* Butterflies */
+  .butterfly {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    z-index: 3;
+    transform-origin: center;
+  }
+
+  .wing {
+    position: absolute;
+    width: 18px;
+    height: 26px;
+    top: 0;
+    border-radius: 50% 50% 50% 50%;
+    background: linear-gradient(135deg, #e0a3ff, #b86bf0);
+    box-shadow: 0 0 10px rgba(216, 145, 255, 0.7);
+    animation: flap 0.35s ease-in-out infinite alternate;
+  }
+
+  .wing.left {
+    left: 2px;
+    transform-origin: right center;
+  }
+
+  .wing.right {
+    right: 2px;
+    transform-origin: left center;
+    animation-delay: 0.05s;
+  }
+
+  .body-line {
+    position: absolute;
+    left: 50%;
+    top: 2px;
+    width: 3px;
+    height: 30px;
+    background: #4a235a;
+    border-radius: 3px;
+    transform: translateX(-50%);
+  }
+
+  @keyframes flap {
+    from { transform: scaleX(1) rotate(0deg); }
+    to   { transform: scaleX(0.4) rotate(8deg); }
+  }
+
+  /* Flight paths for each butterfly */
+  .b1 { top: 70%; left: 5%; animation: fly1 9s linear infinite; }
+  .b2 { top: 15%; left: 80%; animation: fly2 11s linear infinite; }
+  .b3 { top: 50%; left: 50%; animation: fly3 13s linear infinite; }
+  .b4 { top: 85%; left: 70%; animation: fly1 10s linear infinite reverse; }
+  .b5 { top: 25%; left: 15%; animation: fly2 8s linear infinite reverse; }
+
+  @keyframes fly1 {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    25%  { transform: translate(120px, -80px) rotate(15deg); }
+    50%  { transform: translate(260px, 10px) rotate(-10deg); }
+    75%  { transform: translate(140px, 100px) rotate(10deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  @keyframes fly2 {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    30%  { transform: translate(-140px, 60px) rotate(-15deg); }
+    60%  { transform: translate(-80px, -90px) rotate(10deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  @keyframes fly3 {
+    0%   { transform: translate(0, 0) scale(1); }
+    20%  { transform: translate(80px, -60px) scale(1.1); }
+    40%  { transform: translate(160px, 40px) scale(0.9); }
+    60%  { transform: translate(40px, 100px) scale(1.05); }
+    80%  { transform: translate(-80px, 30px) scale(0.95); }
+    100% { transform: translate(0, 0) scale(1); }
+  }
+
+  .sparkle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #fff0fc;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: twinkle 2.5s ease-in-out infinite;
+  }
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.4); }
+  }
+</style>
+</head>
+<body>
+
+  <div class="glow glow1"></div>
+  <div class="glow glow2"></div>
+
+  <!-- Butterflies -->
+  <div class="butterfly b1"><div class="body-line"></div><div class="wing left"></div><div class="wing right"></div></div>
+  <div class="butterfly b2"><div class="body-line"></div><div class="wing left"></div><div class="wing right"></div></div>
+  <div class="butterfly b3"><div class="body-line"></div><div class="wing left"></div><div class="wing right"></div></div>
+  <div class="butterfly b4"><div class="body-line"></div><div class="wing left"></div><div class="wing right"></div></div>
+  <div class="butterfly b5"><div class="body-line"></div><div class="wing left"></div><div class="wing right"></div></div>
+
+  <div class="card">
+    <h1>Happy Birthday, po MAMA! 🦋</h1>
+    <p>
+      Happy Brthday sa mama kong maganda hihi.<br>
+      Thank you for your endless love, strength, warmth and the sacrifices mo po sa akin.<br>
+      Wishing you a day as wonderful as you are MAMA<br>
+       I LOVE YOUUU SOO MUCH PO. <span class="heart">💜</span>
+    </p>
+  </div>
+
+  <script>
+    
+    const body = document.body;
+    for (let i = 0; i < 30; i++) {
+      const s = document.createElement('div');
+      s.className = 'sparkle';
+      s.style.top = Math.random() * 100 + 'vh';
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.animationDelay = (Math.random() * 2.5) + 's';
+      body.appendChild(s);
+    }
+  </script>
+
+</body>
+</html>
